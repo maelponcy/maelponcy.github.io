@@ -1,0 +1,165 @@
+{
+  "collection": "New York",
+  "source_folder": "08",
+  "duplicates_omitted": [
+    {
+      "source": "IMG_1208.heic",
+      "count": 1,
+      "sha256": "eda8a806dfc2123076567331a5162cbe0a2c297fbd7792fd026db24a19f9dcab"
+    }
+  ],
+  "images": [
+    {
+      "source": "IMG_5833.HEIC",
+      "sha256": "991d293220097d334dd5142da0c8605371671dd5c90c134d6b730bb0c7fc6ee6",
+      "file": "nyc-01.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 181186
+    },
+    {
+      "source": "IMG_1360.HEIC",
+      "sha256": "9ac1116ed1b36d4db6b0327947d3a93c9e093585e0e5c6aa83843088ccb92622",
+      "file": "nyc-02.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 263850
+    },
+    {
+      "source": "IMG_1208.heic",
+      "sha256": "eda8a806dfc2123076567331a5162cbe0a2c297fbd7792fd026db24a19f9dcab",
+      "file": "nyc-03.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 262153
+    },
+    {
+      "source": "IMG_5069.HEIC",
+      "sha256": "d45015433c2f874d48d274168fad90b4922a51ef11112c9f4f749aceb3d524f2",
+      "file": "nyc-04.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 406452
+    },
+    {
+      "source": "IMG_4626.HEIC",
+      "sha256": "564efefc091326c17d8bc77851d9fab75d27d5e12e9e62be4fef9c5e72e6b49d",
+      "file": "nyc-05.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 354016
+    },
+    {
+      "source": "IMG_5382.HEIC",
+      "sha256": "dcc4aeffc232e7b8f1992ede587d63612b1fc7818438787169bdd1f0d0c14f75",
+      "file": "nyc-06.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 215850
+    },
+    {
+      "source": "IMG_9875.HEIC",
+      "sha256": "630f2571bf37e6857ca7dbc24b018993a72197912730559a97f69ec49963a42a",
+      "file": "nyc-07.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 332704
+    },
+    {
+      "source": "IMG_0218.HEIC",
+      "sha256": "2db6203b46cca21bc1859d49435eb908e5a03a0e989d8657e6d9939a96d2d04b",
+      "file": "nyc-08.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 159745
+    },
+    {
+      "source": "IMG_3501.JPG",
+      "sha256": "bd71743bfb0bbcaade4255562c01524c8a0afb2937aaabf045d78b307f375b14",
+      "file": "nyc-09.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 67964
+    },
+    {
+      "source": "DSC08179.png",
+      "sha256": "97bc31b3754158bd12991c4848044b1b8bcd06f771788ec3702ff123f6ac23f9",
+      "file": "nyc-10.jpg",
+      "width": 1051,
+      "height": 1400,
+      "web_bytes": 126401
+    },
+    {
+      "source": "DSC08131.png",
+      "sha256": "0f9b6eae8d81f7eeeea9ea95da4a51924b56188665be2e99731c4c2f8d8e0ccd",
+      "file": "nyc-11.jpg",
+      "width": 1051,
+      "height": 1400,
+      "web_bytes": 135404
+    },
+    {
+      "source": "IMG_6221.HEIC",
+      "sha256": "259cab0db1ec36085d2a5b113d82a46730ccdd94d3670e39ae34588d02d0f98b",
+      "file": "nyc-12.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 246870
+    },
+    {
+      "source": "IMG_6242.HEIC",
+      "sha256": "3e1b60327e8997b75e10d34a0860ad6a845b8b91a0984fb4397d9b1603d10376",
+      "file": "nyc-13.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 316166
+    },
+    {
+      "source": "IMG_7486.HEIC",
+      "sha256": "6a023e115ed8b04176cb3924e001d6faa2403b8ee6b2dcfc9523ef8d84f889ca",
+      "file": "nyc-14.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 247470
+    },
+    {
+      "source": "IMG_8218.HEIC",
+      "sha256": "49b2697faebb200a8ebf637702ab44b7b6bbcdc56533df53588acd33ffb57f3b",
+      "file": "nyc-15.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 183603
+    },
+    {
+      "source": "281F9823-CD7A-4524-9532-D665296ADE35.jpg",
+      "sha256": "93cb72edcad1241f56ffa7654ee60d5b6aa8ccbd6f9715b62cef2af2bb0fe182",
+      "file": "nyc-16.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 342416
+    },
+    {
+      "source": "IMG_5776.HEIC",
+      "sha256": "ba8f688bbbd4fe50e6339141993d04235d3120e875c3393cab4e7228a011803a",
+      "file": "nyc-17.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 337163
+    },
+    {
+      "source": "IMG_9262.HEIC",
+      "sha256": "fe74aa5765ea4779313848a27fe0fc3c4beb9d9d940e1ff05b919ba7fb274d40",
+      "file": "nyc-18.jpg",
+      "width": 1050,
+      "height": 1400,
+      "web_bytes": 289437
+    },
+    {
+      "source": "IMG_1873.JPG",
+      "sha256": "ab0712785d8266f023a9e04ff6a0f1cea1f4298ff75319998be3d243b69f4ea1",
+      "file": "nyc-19.jpg",
+      "width": 788,
+      "height": 1400,
+      "web_bytes": 220860
+    }
+  ]
+}
