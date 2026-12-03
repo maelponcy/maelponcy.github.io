@@ -1,0 +1,85 @@
+{
+  "collection": "Miami",
+  "images": [
+    {
+      "source": "IMG_8507.heic",
+      "sha256": "76908203be01c66a2e218396ebeab5e5eea53ca948ab051ec451d6a4b5e7c012",
+      "file": "miami-01.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 433405
+    },
+    {
+      "source": "IMG_8511.heic",
+      "sha256": "7ce4b871ef488a748f907b9b808249dfa949628c5f4cf761b8ba5883579f16c4",
+      "file": "miami-02.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 246458
+    },
+    {
+      "source": "IMG_9646.jpg",
+      "sha256": "e1357f01fcfabdb78ce2f92bbaa4cb2d7839eac784d229a261296924b0d66e06",
+      "file": "miami-03.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 101794
+    },
+    {
+      "source": "IMG_9192.heic",
+      "sha256": "a170380c894bc180bd4ab28a0b1908c34a16ad032d9787c2a39b938ed87cbe15",
+      "file": "miami-04.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 262873
+    },
+    {
+      "source": "IMG_8468.heic",
+      "sha256": "21a3f07142c1c4567c46789401da99005014064623b98c6d4e46e775bb90a292",
+      "file": "miami-05.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 146737
+    },
+    {
+      "source": "IMG_9186.heic",
+      "sha256": "2aa1323669bcd00e282dcf3970214f771efbcea3c135e8908076bfdff6c70b60",
+      "file": "miami-06.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 317824
+    },
+    {
+      "source": "IMG_8816.heic",
+      "sha256": "d80e2964a8a07b3c7fa9e59ac905a70b93ce0d26a779ed3a23911f63476302b0",
+      "file": "miami-07.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 99523
+    },
+    {
+      "source": "DSCN1075.jpg",
+      "sha256": "8cca1408bfb0ad3893ae2e0c828abf4984fcb5524250dfe124eb3f4e80012b86",
+      "file": "miami-08.jpg",
+      "width": 1400,
+      "height": 1050,
+      "web_bytes": 199596
+    },
+    {
+      "source": "IMG_8637.heic",
+      "sha256": "9ce16ab2507faf6145f916ac052558f43298695b853dd654d9a5e1c3a9fae7ab",
+      "file": "miami-09.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 149769
+    },
+    {
+      "source": "IMG_8495.heic",
+      "sha256": "04c5b104cd32aff7d2a94dcce557ae3418a199a44fa7d069ecf6c6ddba97a4e7",
+      "file": "miami-10.jpg",
+      "width": 787,
+      "height": 1400,
+      "web_bytes": 206737
+    }
+  ]
+}
